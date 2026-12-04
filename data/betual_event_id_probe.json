@@ -6,26 +6,140 @@
     18296755,
     31485775
   ],
-  "get_results": [],
-  "get_result_games": [],
-  "errors": [
-    "get_results 18296834: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_result_games 18296834: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_results 31485451: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_result_games 31485451: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_results 18296755: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_result_games 18296755: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_results 31485775: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "get_result_games 31485775: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "catalogue competition 18296834: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "catalogue competition 18296755: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "catalogue game 31485451: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "catalogue game 31485775: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "empty: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "sport_type_0: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "sport_type_1: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "sport_type_2: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/",
-    "date_only: 500 Server Error: Internal Server Error for url: https://eu-swarm-lp.betconstruct.com/"
+  "get_results": [
+    {
+      "game_id": 18296834,
+      "code": 0,
+      "keys": [],
+      "sample": "{}"
+    },
+    {
+      "game_id": 31485451,
+      "code": 0,
+      "keys": [],
+      "sample": "{}"
+    },
+    {
+      "game_id": 18296755,
+      "code": 0,
+      "keys": [],
+      "sample": "{}"
+    },
+    {
+      "game_id": 31485775,
+      "code": 0,
+      "keys": [],
+      "sample": "{}"
+    }
   ],
-  "catalogue_lookups": []
+  "get_result_games": [
+    {
+      "game_id": 18296834,
+      "code": 0,
+      "count": 0,
+      "sample": []
+    },
+    {
+      "game_id": 31485451,
+      "code": 0,
+      "count": 0,
+      "sample": []
+    },
+    {
+      "game_id": 18296755,
+      "code": 0,
+      "count": 0,
+      "sample": []
+    },
+    {
+      "game_id": 31485775,
+      "code": 0,
+      "count": 0,
+      "sample": []
+    }
+  ],
+  "errors": [],
+  "catalogue_lookups": [
+    {
+      "kind": "competition",
+      "id": 18296834,
+      "code": 0,
+      "data": {
+        "competition": {
+          "18296834": {
+            "id": 18296834,
+            "name": "Betual Turkiye Super Lig",
+            "_parent_id": 16610001
+          }
+        }
+      }
+    },
+    {
+      "kind": "competition",
+      "id": 18296755,
+      "code": 0,
+      "data": {
+        "competition": {
+          "18296755": {
+            "name": "Betual England Premier League",
+            "_parent_id": 16610001,
+            "id": 18296755
+          }
+        }
+      }
+    },
+    {
+      "kind": "game",
+      "id": 31485451,
+      "code": 0,
+      "data": {
+        "game": {}
+      }
+    },
+    {
+      "kind": "game",
+      "id": 31485775,
+      "code": 0,
+      "data": {
+        "game": {}
+      }
+    }
+  ],
+  "broad_queries": [
+    {
+      "variant": "empty",
+      "code": 0,
+      "count": 0,
+      "sample": [],
+      "data_keys": []
+    },
+    {
+      "variant": "sport_type_0",
+      "code": 0,
+      "count": 0,
+      "sample": [],
+      "data_keys": []
+    },
+    {
+      "variant": "sport_type_1",
+      "code": 0,
+      "count": 0,
+      "sample": [],
+      "data_keys": []
+    },
+    {
+      "variant": "sport_type_2",
+      "code": 0,
+      "count": 0,
+      "sample": [],
+      "data_keys": []
+    },
+    {
+      "variant": "date_only",
+      "code": 0,
+      "count": 0,
+      "sample": [],
+      "data_keys": []
+    }
+  ]
 }
