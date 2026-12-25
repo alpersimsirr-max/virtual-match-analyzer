@@ -1,216 +1,1402 @@
 {
-  "updated_at": "2026-12-25T14:58:15.012384+00:00",
-  "source_fetched_at": "2026-12-25T14:47:47.270630+00:00",
-  "source_age_seconds": 627.7,
-  "source_fresh": false,
-  "status": "waiting_for_live_data",
+  "updated_at": "2026-12-25T20:15:55.551209+00:00",
+  "source_fetched_at": "2026-12-25T20:15:54.717019+00:00",
+  "source_age_seconds": 0.4,
+  "source_fresh": true,
+  "status": "success",
   "archive_match_count": 2004,
-  "live_catalogue_count": 37,
-  "football_live_count": 25,
-  "live_forecast_count": 0,
-  "waiting_count": 25,
+  "live_catalogue_count": 84,
+  "football_live_count": 22,
+  "live_forecast_count": 22,
+  "waiting_count": 0,
   "note": "Only verified live score and minute can trigger a live prediction. No pre-match estimate is presented as a live prediction.",
-  "forecasts": [],
-  "waiting_for_live_data": [
+  "forecasts": [
     {
-      "game_id": "32021434",
-      "home_team": "Amedspor SK Virtual",
-      "away_team": "Alanyaspor Virtual",
+      "game_id": "32023325",
+      "home_team": "Olympique Lyonnais Virtual",
+      "away_team": "Strasbourg Virtual",
+      "live_state": {
+        "minute": 33,
+        "score": "0-1"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "11",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Olympique Lyonnais Virtual - Strasbourg Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 62,
+            "goals_against": 27,
+            "avg_scored": 1.88,
+            "avg_conceded": 0.82,
+            "ht_goals_for": 30,
+            "ht_goals_against": 12
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 64,
+            "goals_against": 48,
+            "avg_scored": 1.88,
+            "avg_conceded": 1.41,
+            "ht_goals_for": 28,
+            "ht_goals_against": 21
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 33,
+          "score": "0-1"
+        },
+        "half_time_prediction": "0-1",
+        "half_time_status": "forecast",
+        "full_time_prediction": "1-1",
+        "alternative_scores": [
+          "0-1",
+          "1-2"
+        ],
+        "probabilities": {
+          "over_2_5": 0.55,
+          "over_3_5": 0.281,
+          "over_4_5": 0.116,
+          "home_win": 0.157,
+          "draw": 0.242,
+          "away_win": 0.602,
+          "home_to_score_again": 0.644,
+          "away_to_score_again": 0.557,
+          "any_more_goal": 0.842,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021428",
-      "home_team": "Corum FK Virtual",
-      "away_team": "Galatasaray Virtual",
+      "game_id": "32023359",
+      "home_team": "Getafe Virtual",
+      "away_team": "Elche CF Virtual",
+      "live_state": {
+        "minute": 15,
+        "score": "1-0"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "5",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Getafe Virtual - Elche CF Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 37,
+            "goals_for": 38,
+            "goals_against": 54,
+            "avg_scored": 1.03,
+            "avg_conceded": 1.46,
+            "ht_goals_for": 22,
+            "ht_goals_against": 21
+          },
+          "away": {
+            "played": 36,
+            "goals_for": 31,
+            "goals_against": 67,
+            "avg_scored": 0.86,
+            "avg_conceded": 1.86,
+            "ht_goals_for": 13,
+            "ht_goals_against": 40
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 37,
+        "away_team_matches": 36,
+        "live_state": {
+          "minute": 15,
+          "score": "1-0"
+        },
+        "half_time_prediction": "1-0",
+        "half_time_status": "forecast",
+        "full_time_prediction": "2-1",
+        "alternative_scores": [
+          "2-0",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.653,
+          "over_3_5": 0.386,
+          "over_4_5": 0.187,
+          "home_win": 0.698,
+          "draw": 0.19,
+          "away_win": 0.112,
+          "home_to_score_again": 0.706,
+          "away_to_score_again": 0.634,
+          "any_more_goal": 0.893,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021506",
-      "home_team": "Liverpool Virtual",
-      "away_team": "Coventry City Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021610",
-      "home_team": "Real Sociedad Virtual",
-      "away_team": "Deportivo Alaves Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021508",
-      "home_team": "Arsenal Virtual",
-      "away_team": "Tottenham Hotspur Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021431",
-      "home_team": "Besiktas Virtual",
-      "away_team": "Trabzonspor Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021432",
-      "home_team": "Erzurumspor FK Virtual",
-      "away_team": "Kasimpasa Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021509",
-      "home_team": "Everton Virtual",
-      "away_team": "Crystal Palace Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021616",
-      "home_team": "Elche CF Virtual",
-      "away_team": "Barcelona Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021427",
-      "home_team": "Konyaspor Virtual",
-      "away_team": "Kocaelispor Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021433",
-      "home_team": "Gaziantep FK Virtual",
-      "away_team": "Fenerbahce Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021505",
-      "home_team": "Chelsea Virtual",
-      "away_team": "Bournemouth Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021507",
-      "home_team": "Ipswich Town Virtual",
-      "away_team": "Brighton and Hove Albion Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021510",
-      "home_team": "Leeds United Virtual",
-      "away_team": "Brentford Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021611",
-      "home_team": "Racing Santander Virtual",
-      "away_team": "Getafe Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021614",
-      "home_team": "Deportivo de A Coruna Virtual",
-      "away_team": "Valencia Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021430",
-      "home_team": "Genclerbirligi SK Virtual",
-      "away_team": "Caykur Rizespor Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021617",
+      "game_id": "32023357",
       "home_team": "Villarreal Virtual",
-      "away_team": "Real Madrid Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021511",
-      "home_team": "Aston Villa Virtual",
-      "away_team": "Nottingham Forest Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021512",
-      "home_team": "Manchester United Virtual",
-      "away_team": "Hull City Virtual",
-      "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
-    },
-    {
-      "game_id": "32021618",
-      "home_team": "Athletic Bilbao Virtual",
       "away_team": "Espanyol Virtual",
+      "live_state": {
+        "minute": 15,
+        "score": "1-0"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "5",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Villarreal Virtual - Espanyol Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 35,
+            "goals_for": 76,
+            "goals_against": 42,
+            "avg_scored": 2.17,
+            "avg_conceded": 1.2,
+            "ht_goals_for": 35,
+            "ht_goals_against": 21
+          },
+          "away": {
+            "played": 36,
+            "goals_for": 50,
+            "goals_against": 59,
+            "avg_scored": 1.39,
+            "avg_conceded": 1.64,
+            "ht_goals_for": 24,
+            "ht_goals_against": 25
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 35,
+        "away_team_matches": 36,
+        "live_state": {
+          "minute": 15,
+          "score": "1-0"
+        },
+        "half_time_prediction": "1-0",
+        "half_time_status": "forecast",
+        "full_time_prediction": "2-1",
+        "alternative_scores": [
+          "2-0",
+          "3-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.743,
+          "over_3_5": 0.495,
+          "over_4_5": 0.276,
+          "home_win": 0.731,
+          "draw": 0.166,
+          "away_win": 0.104,
+          "home_to_score_again": 0.788,
+          "away_to_score_again": 0.667,
+          "any_more_goal": 0.93,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021514",
-      "home_team": "Manchester City Virtual",
-      "away_team": "Sunderland Virtual",
+      "game_id": "32023264",
+      "home_team": "Konyaspor Virtual",
+      "away_team": "Genclerbirligi SK Virtual",
+      "live_state": {
+        "minute": 70,
+        "score": "1-1"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "25",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Konyaspor Virtual - Genclerbirligi SK Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 32,
+            "goals_for": 46,
+            "goals_against": 48,
+            "avg_scored": 1.44,
+            "avg_conceded": 1.5,
+            "ht_goals_for": 24,
+            "ht_goals_against": 16
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 32,
+            "goals_against": 67,
+            "avg_scored": 0.94,
+            "avg_conceded": 1.97,
+            "ht_goals_for": 15,
+            "ht_goals_against": 36
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 32,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 70,
+          "score": "1-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "1-1",
+        "alternative_scores": [
+          "2-1",
+          "1-2"
+        ],
+        "probabilities": {
+          "over_2_5": 0.478,
+          "over_3_5": 0.139,
+          "over_4_5": 0.028,
+          "home_win": 0.251,
+          "draw": 0.577,
+          "away_win": 0.172,
+          "home_to_score_again": 0.314,
+          "away_to_score_again": 0.239,
+          "any_more_goal": 0.478,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021612",
-      "home_team": "Real Betis Virtual",
+      "game_id": "32023261",
+      "home_team": "Corum FK Virtual",
+      "away_team": "Caykur Rizespor Virtual",
+      "live_state": {
+        "minute": 70,
+        "score": "2-1"
+      },
+      "sport": "football",
+      "display_clock": "25",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Corum FK Virtual - Caykur Rizespor Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 41,
+            "goals_against": 52,
+            "avg_scored": 1.24,
+            "avg_conceded": 1.58,
+            "ht_goals_for": 16,
+            "ht_goals_against": 28
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 37,
+            "goals_against": 54,
+            "avg_scored": 1.09,
+            "avg_conceded": 1.59,
+            "ht_goals_for": 18,
+            "ht_goals_against": 25
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 70,
+          "score": "2-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "2-1",
+        "alternative_scores": [
+          "3-1",
+          "2-2"
+        ],
+        "probabilities": {
+          "over_2_5": 1.0,
+          "over_3_5": 0.463,
+          "over_4_5": 0.129,
+          "home_win": 0.808,
+          "draw": 0.166,
+          "away_win": 0.027,
+          "home_to_score_again": 0.279,
+          "away_to_score_again": 0.255,
+          "any_more_goal": 0.463,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023323",
+      "home_team": "AS Monaco Virtual",
+      "away_team": "OGC Nice Virtual",
+      "live_state": {
+        "minute": 33,
+        "score": "0-1"
+      },
+      "sport": "football",
+      "display_clock": "11",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "AS Monaco Virtual - OGC Nice Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 64,
+            "goals_against": 37,
+            "avg_scored": 1.94,
+            "avg_conceded": 1.12,
+            "ht_goals_for": 30,
+            "ht_goals_against": 21
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 55,
+            "goals_against": 35,
+            "avg_scored": 1.67,
+            "avg_conceded": 1.06,
+            "ht_goals_for": 35,
+            "ht_goals_against": 20
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 33,
+          "score": "0-1"
+        },
+        "half_time_prediction": "0-1",
+        "half_time_status": "forecast",
+        "full_time_prediction": "0-1",
+        "alternative_scores": [
+          "1-1",
+          "0-2"
+        ],
+        "probabilities": {
+          "over_2_5": 0.538,
+          "over_3_5": 0.27,
+          "over_4_5": 0.109,
+          "home_win": 0.132,
+          "draw": 0.228,
+          "away_win": 0.639,
+          "home_to_score_again": 0.612,
+          "away_to_score_again": 0.575,
+          "any_more_goal": 0.835,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023277",
+      "home_team": "Freiburg Virtual",
+      "away_team": "1. FC Union Berlin Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "1-0"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Freiburg Virtual - 1. FC Union Berlin Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 49,
+            "goals_against": 44,
+            "avg_scored": 1.44,
+            "avg_conceded": 1.29,
+            "ht_goals_for": 26,
+            "ht_goals_against": 18
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 35,
+            "goals_against": 43,
+            "avg_scored": 1.03,
+            "avg_conceded": 1.26,
+            "ht_goals_for": 15,
+            "ht_goals_against": 22
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 61,
+          "score": "1-0"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "1-0",
+        "alternative_scores": [
+          "2-0",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.201,
+          "over_3_5": 0.051,
+          "over_4_5": 0.01,
+          "home_win": 0.783,
+          "draw": 0.179,
+          "away_win": 0.037,
+          "home_to_score_again": 0.362,
+          "away_to_score_again": 0.314,
+          "any_more_goal": 0.563,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023293",
+      "home_team": "Ipswich Town Virtual",
+      "away_team": "Newcastle United Virtual",
+      "live_state": {
+        "minute": 45,
+        "score": "1-1"
+      },
+      "sport": "football",
+      "display_clock": "15",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Ipswich Town Virtual - Newcastle United Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 38,
+            "goals_for": 53,
+            "goals_against": 82,
+            "avg_scored": 1.39,
+            "avg_conceded": 2.16,
+            "ht_goals_for": 27,
+            "ht_goals_against": 44
+          },
+          "away": {
+            "played": 37,
+            "goals_for": 49,
+            "goals_against": 52,
+            "avg_scored": 1.32,
+            "avg_conceded": 1.41,
+            "ht_goals_for": 27,
+            "ht_goals_against": 27
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 38,
+        "away_team_matches": 37,
+        "live_state": {
+          "minute": 45,
+          "score": "1-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "1-1",
+        "alternative_scores": [
+          "1-2",
+          "2-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.788,
+          "over_3_5": 0.459,
+          "over_4_5": 0.204,
+          "home_win": 0.286,
+          "draw": 0.359,
+          "away_win": 0.355,
+          "home_to_score_again": 0.511,
+          "away_to_score_again": 0.566,
+          "any_more_goal": 0.788,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023274",
+      "home_team": "1. FC Koln Virtual",
+      "away_team": "Hamburger SV Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "2-0"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "1. FC Koln Virtual - Hamburger SV Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 42,
+            "goals_against": 58,
+            "avg_scored": 1.24,
+            "avg_conceded": 1.71,
+            "ht_goals_for": 16,
+            "ht_goals_against": 28
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 26,
+            "goals_against": 47,
+            "avg_scored": 0.79,
+            "avg_conceded": 1.42,
+            "ht_goals_for": 18,
+            "ht_goals_against": 26
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 61,
+          "score": "2-0"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "2-0",
+        "alternative_scores": [
+          "3-0",
+          "2-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.566,
+          "over_3_5": 0.204,
+          "over_4_5": 0.053,
+          "home_win": 0.96,
+          "draw": 0.035,
+          "away_win": 0.005,
+          "home_to_score_again": 0.359,
+          "away_to_score_again": 0.324,
+          "any_more_goal": 0.566,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023276",
+      "home_team": "Werder Bremen Virtual",
+      "away_team": "Eintracht Frankfurt Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "2-1"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Werder Bremen Virtual - Eintracht Frankfurt Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 36,
+            "goals_against": 41,
+            "avg_scored": 1.09,
+            "avg_conceded": 1.24,
+            "ht_goals_for": 21,
+            "ht_goals_against": 18
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 52,
+            "goals_against": 50,
+            "avg_scored": 1.53,
+            "avg_conceded": 1.47,
+            "ht_goals_for": 25,
+            "ht_goals_against": 33
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 61,
+          "score": "2-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "2-1",
+        "alternative_scores": [
+          "2-2",
+          "3-1"
+        ],
+        "probabilities": {
+          "over_2_5": 1.0,
+          "over_3_5": 0.581,
+          "over_4_5": 0.216,
+          "home_win": 0.749,
+          "draw": 0.201,
+          "away_win": 0.05,
+          "home_to_score_again": 0.35,
+          "away_to_score_again": 0.355,
+          "any_more_goal": 0.581,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023260",
+      "home_team": "Goztepe SK Virtual",
+      "away_team": "Besiktas Virtual",
+      "live_state": {
+        "minute": 70,
+        "score": "0-4"
+      },
+      "sport": "football",
+      "display_clock": "25",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Goztepe SK Virtual - Besiktas Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 65,
+            "goals_against": 39,
+            "avg_scored": 1.91,
+            "avg_conceded": 1.15,
+            "ht_goals_for": 30,
+            "ht_goals_against": 16
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 80,
+            "goals_against": 33,
+            "avg_scored": 2.35,
+            "avg_conceded": 0.97,
+            "ht_goals_for": 31,
+            "ht_goals_against": 22
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 70,
+          "score": "0-4"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "0-4",
+        "alternative_scores": [
+          "0-5",
+          "1-4"
+        ],
+        "probabilities": {
+          "over_2_5": 1.0,
+          "over_3_5": 1.0,
+          "over_4_5": 0.501,
+          "home_win": 0.0,
+          "draw": 0.0,
+          "away_win": 1.0,
+          "home_to_score_again": 0.279,
+          "away_to_score_again": 0.307,
+          "any_more_goal": 0.501,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023356",
+      "home_team": "Athletic Bilbao Virtual",
       "away_team": "Levante Virtual",
+      "live_state": {
+        "minute": 15,
+        "score": "1-0"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "5",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Athletic Bilbao Virtual - Levante Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 38,
+            "goals_for": 46,
+            "goals_against": 63,
+            "avg_scored": 1.21,
+            "avg_conceded": 1.66,
+            "ht_goals_for": 24,
+            "ht_goals_against": 29
+          },
+          "away": {
+            "played": 37,
+            "goals_for": 38,
+            "goals_against": 71,
+            "avg_scored": 1.03,
+            "avg_conceded": 1.92,
+            "ht_goals_for": 21,
+            "ht_goals_against": 31
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 38,
+        "away_team_matches": 37,
+        "live_state": {
+          "minute": 15,
+          "score": "1-0"
+        },
+        "half_time_prediction": "1-0",
+        "half_time_status": "forecast",
+        "full_time_prediction": "2-1",
+        "alternative_scores": [
+          "2-0",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.699,
+          "over_3_5": 0.439,
+          "over_4_5": 0.228,
+          "home_win": 0.681,
+          "draw": 0.191,
+          "away_win": 0.128,
+          "home_to_score_again": 0.73,
+          "away_to_score_again": 0.675,
+          "any_more_goal": 0.912,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021615",
-      "home_team": "Malaga CF Virtual",
-      "away_team": "Osasuna Virtual",
+      "game_id": "32023326",
+      "home_team": "ES Troyes Virtual",
+      "away_team": "Lens Virtual",
+      "live_state": {
+        "minute": 33,
+        "score": "0-1"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "11",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "ES Troyes Virtual - Lens Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 32,
+            "goals_for": 30,
+            "goals_against": 68,
+            "avg_scored": 0.94,
+            "avg_conceded": 2.12,
+            "ht_goals_for": 13,
+            "ht_goals_against": 29
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 30,
+            "goals_against": 35,
+            "avg_scored": 0.88,
+            "avg_conceded": 1.03,
+            "ht_goals_for": 16,
+            "ht_goals_against": 15
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 32,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 33,
+          "score": "0-1"
+        },
+        "half_time_prediction": "0-1",
+        "half_time_status": "forecast",
+        "full_time_prediction": "0-1",
+        "alternative_scores": [
+          "0-2",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.476,
+          "over_3_5": 0.218,
+          "over_4_5": 0.079,
+          "home_win": 0.08,
+          "draw": 0.194,
+          "away_win": 0.726,
+          "home_to_score_again": 0.51,
+          "away_to_score_again": 0.589,
+          "any_more_goal": 0.799,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     },
     {
-      "game_id": "32021513",
-      "home_team": "Newcastle United Virtual",
-      "away_team": "Fulham Virtual",
+      "game_id": "32023262",
+      "home_team": "Amedspor SK Virtual",
+      "away_team": "Galatasaray Virtual",
+      "live_state": {
+        "minute": 70,
+        "score": "3-4"
+      },
       "sport": "football",
-      "status": "blocked_stale_or_missing_source_timestamp",
-      "source_age_seconds": 627.741676
+      "display_clock": "25",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Amedspor SK Virtual - Galatasaray Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 49,
+            "goals_against": 70,
+            "avg_scored": 1.44,
+            "avg_conceded": 2.06,
+            "ht_goals_for": 26,
+            "ht_goals_against": 38
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 84,
+            "goals_against": 29,
+            "avg_scored": 2.47,
+            "avg_conceded": 0.85,
+            "ht_goals_for": 48,
+            "ht_goals_against": 6
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 70,
+          "score": "3-4"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "3-4",
+        "alternative_scores": [
+          "3-5",
+          "4-4"
+        ],
+        "probabilities": {
+          "over_2_5": 1.0,
+          "over_3_5": 1.0,
+          "over_4_5": 1.0,
+          "home_win": 0.021,
+          "draw": 0.139,
+          "away_win": 0.84,
+          "home_to_score_again": 0.245,
+          "away_to_score_again": 0.388,
+          "any_more_goal": 0.538,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023296",
+      "home_team": "Coventry City Virtual",
+      "away_team": "Bournemouth Virtual",
+      "live_state": {
+        "minute": 45,
+        "score": "1-1"
+      },
+      "sport": "football",
+      "display_clock": "15",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Coventry City Virtual - Bournemouth Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 37,
+            "goals_for": 27,
+            "goals_against": 77,
+            "avg_scored": 0.73,
+            "avg_conceded": 2.08,
+            "ht_goals_for": 12,
+            "ht_goals_against": 29
+          },
+          "away": {
+            "played": 37,
+            "goals_for": 65,
+            "goals_against": 50,
+            "avg_scored": 1.76,
+            "avg_conceded": 1.35,
+            "ht_goals_for": 33,
+            "ht_goals_against": 25
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 37,
+        "away_team_matches": 37,
+        "live_state": {
+          "minute": 45,
+          "score": "1-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "1-1",
+        "alternative_scores": [
+          "1-2",
+          "2-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.778,
+          "over_3_5": 0.444,
+          "over_4_5": 0.193,
+          "home_win": 0.217,
+          "draw": 0.357,
+          "away_win": 0.426,
+          "home_to_score_again": 0.437,
+          "away_to_score_again": 0.607,
+          "any_more_goal": 0.778,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023263",
+      "home_team": "Samsunspor Virtual",
+      "away_team": "Alanyaspor Virtual",
+      "live_state": {
+        "minute": 70,
+        "score": "1-1"
+      },
+      "sport": "football",
+      "display_clock": "25",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Samsunspor Virtual - Alanyaspor Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 56,
+            "goals_against": 45,
+            "avg_scored": 1.7,
+            "avg_conceded": 1.36,
+            "ht_goals_for": 26,
+            "ht_goals_against": 24
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 35,
+            "goals_against": 44,
+            "avg_scored": 1.06,
+            "avg_conceded": 1.33,
+            "ht_goals_for": 13,
+            "ht_goals_against": 21
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 70,
+          "score": "1-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "1-1",
+        "alternative_scores": [
+          "2-1",
+          "1-2"
+        ],
+        "probabilities": {
+          "over_2_5": 0.461,
+          "over_3_5": 0.128,
+          "over_4_5": 0.025,
+          "home_win": 0.231,
+          "draw": 0.591,
+          "away_win": 0.177,
+          "home_to_score_again": 0.291,
+          "away_to_score_again": 0.239,
+          "any_more_goal": 0.461,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023280",
+      "home_team": "VfB Stuttgart Virtual",
+      "away_team": "TSG 1899 Hoffenheim Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "0-1"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "VfB Stuttgart Virtual - TSG 1899 Hoffenheim Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 55,
+            "goals_against": 50,
+            "avg_scored": 1.67,
+            "avg_conceded": 1.52,
+            "ht_goals_for": 26,
+            "ht_goals_against": 32
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 66,
+            "goals_against": 33,
+            "avg_scored": 1.94,
+            "avg_conceded": 0.97,
+            "ht_goals_for": 32,
+            "ht_goals_against": 18
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 61,
+          "score": "0-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "0-1",
+        "alternative_scores": [
+          "0-2",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.255,
+          "over_3_5": 0.076,
+          "over_4_5": 0.018,
+          "home_win": 0.045,
+          "draw": 0.185,
+          "away_win": 0.77,
+          "home_to_score_again": 0.354,
+          "away_to_score_again": 0.416,
+          "any_more_goal": 0.623,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023328",
+      "home_team": "Stade Rennais Virtual",
+      "away_team": "Le Havre Virtual",
+      "live_state": {
+        "minute": 33,
+        "score": "1-0"
+      },
+      "sport": "football",
+      "display_clock": "11",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Stade Rennais Virtual - Le Havre Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 44,
+            "goals_against": 42,
+            "avg_scored": 1.29,
+            "avg_conceded": 1.24,
+            "ht_goals_for": 20,
+            "ht_goals_against": 24
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 26,
+            "goals_against": 58,
+            "avg_scored": 0.79,
+            "avg_conceded": 1.76,
+            "ht_goals_for": 16,
+            "ht_goals_against": 31
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 33,
+          "score": "1-0"
+        },
+        "half_time_prediction": "1-0",
+        "half_time_status": "forecast",
+        "full_time_prediction": "1-0",
+        "alternative_scores": [
+          "2-0",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.483,
+          "over_3_5": 0.223,
+          "over_4_5": 0.082,
+          "home_win": 0.76,
+          "draw": 0.175,
+          "away_win": 0.065,
+          "home_to_score_again": 0.621,
+          "away_to_score_again": 0.482,
+          "any_more_goal": 0.803,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023292",
+      "home_team": "Sunderland Virtual",
+      "away_team": "Manchester City Virtual",
+      "live_state": {
+        "minute": 45,
+        "score": "0-1"
+      },
+      "sport": "football",
+      "display_clock": "15",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Sunderland Virtual - Manchester City Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 35,
+            "goals_for": 43,
+            "goals_against": 44,
+            "avg_scored": 1.23,
+            "avg_conceded": 1.26,
+            "ht_goals_for": 21,
+            "ht_goals_against": 23
+          },
+          "away": {
+            "played": 38,
+            "goals_for": 98,
+            "goals_against": 42,
+            "avg_scored": 2.58,
+            "avg_conceded": 1.11,
+            "ht_goals_for": 53,
+            "ht_goals_against": 18
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 35,
+        "away_team_matches": 38,
+        "live_state": {
+          "minute": 45,
+          "score": "0-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "0-1",
+        "alternative_scores": [
+          "0-2",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.452,
+          "over_3_5": 0.199,
+          "over_4_5": 0.069,
+          "home_win": 0.063,
+          "draw": 0.178,
+          "away_win": 0.76,
+          "home_to_score_again": 0.465,
+          "away_to_score_again": 0.595,
+          "any_more_goal": 0.783,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023281",
+      "home_team": "Bayern Munich Virtual",
+      "away_team": "Paderborn 07 Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "2-0"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Bayern Munich Virtual - Paderborn 07 Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 87,
+            "goals_against": 25,
+            "avg_scored": 2.56,
+            "avg_conceded": 0.74,
+            "ht_goals_for": 48,
+            "ht_goals_against": 12
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 19,
+            "goals_against": 65,
+            "avg_scored": 0.58,
+            "avg_conceded": 1.97,
+            "ht_goals_for": 13,
+            "ht_goals_against": 40
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 61,
+          "score": "2-0"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "2-0",
+        "alternative_scores": [
+          "3-0",
+          "2-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.618,
+          "over_3_5": 0.25,
+          "over_4_5": 0.073,
+          "home_win": 0.985,
+          "draw": 0.013,
+          "away_win": 0.001,
+          "home_to_score_again": 0.506,
+          "away_to_score_again": 0.227,
+          "any_more_goal": 0.618,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023282",
+      "home_team": "SV Elversberg Virtual",
+      "away_team": "Bayer 04 Leverkusen Virtual",
+      "live_state": {
+        "minute": 61,
+        "score": "0-1"
+      },
+      "sport": "football",
+      "display_clock": "16",
+      "period": "second_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "SV Elversberg Virtual - Bayer 04 Leverkusen Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 34,
+            "goals_for": 44,
+            "goals_against": 71,
+            "avg_scored": 1.29,
+            "avg_conceded": 2.09,
+            "ht_goals_for": 23,
+            "ht_goals_against": 30
+          },
+          "away": {
+            "played": 34,
+            "goals_for": 69,
+            "goals_against": 35,
+            "avg_scored": 2.03,
+            "avg_conceded": 1.03,
+            "ht_goals_for": 36,
+            "ht_goals_against": 16
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 34,
+        "away_team_matches": 34,
+        "live_state": {
+          "minute": 61,
+          "score": "0-1"
+        },
+        "half_time_prediction": null,
+        "half_time_status": "completed_not_reconstructed",
+        "full_time_prediction": "0-1",
+        "alternative_scores": [
+          "0-2",
+          "1-1"
+        ],
+        "probabilities": {
+          "over_2_5": 0.283,
+          "over_3_5": 0.09,
+          "over_4_5": 0.022,
+          "home_win": 0.035,
+          "draw": 0.16,
+          "away_win": 0.805,
+          "home_to_score_again": 0.332,
+          "away_to_score_again": 0.477,
+          "any_more_goal": 0.65,
+          "half_time_over_0_5": null
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
+    },
+    {
+      "game_id": "32023327",
+      "home_team": "Angers Virtual",
+      "away_team": "Lille OSC Virtual",
+      "live_state": {
+        "minute": 33,
+        "score": "0-1"
+      },
+      "sport": "football",
+      "display_clock": "11",
+      "period": "first_half",
+      "status": "live_prediction",
+      "prediction": {
+        "match": "Angers Virtual - Lille OSC Virtual",
+        "historical_team_stats": {
+          "home": {
+            "played": 33,
+            "goals_for": 41,
+            "goals_against": 63,
+            "avg_scored": 1.24,
+            "avg_conceded": 1.91,
+            "ht_goals_for": 20,
+            "ht_goals_against": 31
+          },
+          "away": {
+            "played": 33,
+            "goals_for": 47,
+            "goals_against": 40,
+            "avg_scored": 1.42,
+            "avg_conceded": 1.21,
+            "ht_goals_for": 17,
+            "ht_goals_against": 19
+          }
+        },
+        "data_matches": 2004,
+        "home_team_matches": 33,
+        "away_team_matches": 33,
+        "live_state": {
+          "minute": 33,
+          "score": "0-1"
+        },
+        "half_time_prediction": "0-1",
+        "half_time_status": "forecast",
+        "full_time_prediction": "0-2",
+        "alternative_scores": [
+          "0-1",
+          "1-2"
+        ],
+        "probabilities": {
+          "over_2_5": 0.55,
+          "over_3_5": 0.281,
+          "over_4_5": 0.116,
+          "home_win": 0.093,
+          "draw": 0.194,
+          "away_win": 0.713,
+          "home_to_score_again": 0.562,
+          "away_to_score_again": 0.639,
+          "any_more_goal": 0.842,
+          "half_time_over_0_5": 1.0
+        },
+        "warning": "Deneysel tahmin: veri kümesi küçük ve takım başına maç sayısı sınırlı."
+      }
     }
-  ]
+  ],
+  "waiting_for_live_data": []
 }
