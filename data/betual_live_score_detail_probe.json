@@ -1,11 +1,67 @@
 {
-  "updated_at": "2026-12-27T19:07:54.472740+00:00",
+  "updated_at": "2026-12-27T22:51:57.546057+00:00",
   "status": "complete",
   "tested": [
     {
-      "game_id": "32040256",
+      "game_id": "32042141",
+      "home_team": "Panathinaikos BC Virtual",
+      "away_team": "Fenerbahce Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042104",
+      "home_team": "Liaoning Flying Leopards Virtual",
+      "away_team": "Shandong Hi-Speed Kirin Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042128",
       "home_team": "Arsenal Virtual",
-      "away_team": "Manchester City Virtual",
+      "away_team": "Leeds United Virtual",
       "sport_id": null,
       "competition_id": null,
       "competition_name": null,
@@ -13,8 +69,10 @@
         {
           "command": "get_results",
           "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
+          "data_keys": [
+            "lines"
+          ],
+          "data_sample": "{'lines': {'line': [{'line_name': 'Match Result', 'events': {'event_name': []}}, {'line_name': 'Double Chance', 'events': {'event_name': []}}, {'events': {'event_name': ['Over (0.5)']}, 'line_name': 'Total Goals'}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 1 Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'line_name': 'Team 1 Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 1 Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Team 1 Total Goals'}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Team 2 Total Goals'}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Both Teams To Score', 'events': {'event_name': []}}, {'line_name': 'Total Goals Odd/Even', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': '1st Half Result'}, {'line_name': '1st Half Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'events': {'event_name': []}, 'line_name': '1st Half Total Goals'}, {'line_name': '1st Half Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Team 1 Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'line_name': '1st Half Team 1 Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Goals Handicap', 'events': {'event_name': []}}, {'line_name': '1st Half Goals Handicap', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': '1st Half Goals Handicap'}, {'line_name': 'Corners: Result', 'events': {'event_name': []}}, {'line_name': 'Corners: Total', 'events': {'event_name': []}}, {'line_name':"
         },
         {
           "command": "get_result_games",
@@ -31,289 +89,235 @@
       ]
     },
     {
-      "game_id": "32040207",
-      "home_team": "Esenler Erokspor Virtual",
-      "away_team": "Pinar Karsiyaka Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040255",
-      "home_team": "Aston Villa Virtual",
-      "away_team": "Brentford Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040258",
-      "home_team": "Newcastle United Virtual",
-      "away_team": "Everton Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040103",
-      "home_team": "KK Crvena Zvezda Virtual",
-      "away_team": "Olympiacos Piraeus BC Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040209",
-      "home_team": "Trabzonspor Virtual",
-      "away_team": "Anadolu Efes SK Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040220",
-      "home_team": "New Orleans Pelicans Virtual",
-      "away_team": "Utah Jazz Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040219",
-      "home_team": "Detroit Pistons Virtual",
-      "away_team": "Portland Trail Blazers Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040259",
-      "home_team": "Fulham Virtual",
-      "away_team": "Brighton and Hove Albion Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040208",
-      "home_team": "Buyukcekmece SK Virtual",
-      "away_team": "Besiktas JK Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040221",
-      "home_team": "Milwaukee Bucks Virtual",
-      "away_team": "Boston Celtics Virtual",
-      "sport_id": null,
-      "competition_id": null,
-      "competition_name": null,
-      "probes": [
-        {
-          "command": "get_results",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_result_games",
-          "code": 0,
-          "data_keys": [],
-          "data_sample": "{}"
-        },
-        {
-          "command": "get_game_info",
-          "code": 2,
-          "data_keys": [],
-          "data_sample": "{}"
-        }
-      ]
-    },
-    {
-      "game_id": "32040101",
+      "game_id": "32042143",
       "home_team": "Bayern Munich Virtual",
       "away_team": "Virtus Bologna Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042182",
+      "home_team": "Deportivo Alaves Virtual",
+      "away_team": "Barcelona Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [
+            "lines"
+          ],
+          "data_sample": "{'lines': {'line': [{'line_name': 'Match Result', 'events': {'event_name': []}}, {'line_name': 'Double Chance', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Total Goals'}, {'line_name': 'Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Team 1 Total Goals'}, {'line_name': 'Team 1 Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': 'Team 2 Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Goals Handicap'}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'line_name': 'Goals Handicap', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': 'Goals Handicap'}, {'events': {'event_name': []}, 'line_name': 'Both Teams To Score'}, {'line_name': 'Total Goals Odd/Even', 'events': {'event_name': []}}, {'line_name': '1st Half Result', 'events': {'event_name': []}}, {'line_name': '1st Half Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'line_name': '1st Half Total Goals', 'events': {'event_name': []}}, {'events': {'event_name': []}, 'line_name': '1st Half Total Goals'}, {'line_name': '1st Half Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Team 1 Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Team 2 Total Goals', 'events': {'event_name': ['Over (0.5)']}}, {'line_name': '1st Half Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Team 2 Total Goals', 'events': {'event_name': []}}, {'line_name': '1st Half Goals Handicap', 'events': {'event_name': []}}, {'line_name': '1st Half Goals Handicap', 'events': {'event_name': []}}, {'line_name'"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042214",
+      "home_team": "AC Milan Virtual",
+      "away_team": "Lecce Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042238",
+      "home_team": "Caykur Rizespor Virtual",
+      "away_team": "Goztepe SK Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042137",
+      "home_team": "Bayer 04 Leverkusen Virtual",
+      "away_team": "1. FC Koln Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042208",
+      "home_team": "Lazio Virtual",
+      "away_team": "Frosinone Calcio Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042111",
+      "home_team": "KCC Egis Virtual",
+      "away_team": "Wonju DB Promy Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042160",
+      "home_team": "Strasbourg Virtual",
+      "away_team": "ES Troyes Virtual",
+      "sport_id": null,
+      "competition_id": null,
+      "competition_name": null,
+      "probes": [
+        {
+          "command": "get_results",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_result_games",
+          "code": 0,
+          "data_keys": [],
+          "data_sample": "{}"
+        },
+        {
+          "command": "get_game_info",
+          "code": 2,
+          "data_keys": [],
+          "data_sample": "{}"
+        }
+      ]
+    },
+    {
+      "game_id": "32042184",
+      "home_team": "Espanyol Virtual",
+      "away_team": "Deportivo de A Coruna Virtual",
       "sport_id": null,
       "competition_id": null,
       "competition_name": null,
